@@ -1,0 +1,6 @@
+{
+  "name": "$wave",
+  "description": "A community-driven platform for campus artists to share, discover, and rate music tracks and video clips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
